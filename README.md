@@ -1,7 +1,7 @@
 # ARPveil
 
 [Castellano — ir directamente](#castellano)
-<a id="english"></a>
+
 
 **ARP discovery, MITM sessions and traffic inspection from your terminal.**  
 **by EldritchEcho** · Version 0.3.0 · Kali Linux · Python 3
@@ -245,7 +245,6 @@ The source is organized under `arp_tool`: `core.py` (discovery), `packets.py` (p
 
 <a id="castellano"></a>
 
-[Back to English](#english)
 
 **Descubrimiento ARP, sesiones MITM e inspección de tráfico desde la terminal.**
 
